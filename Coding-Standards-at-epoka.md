@@ -1,4 +1,3 @@
-# Coding Standards at epoka
 
 ## General
 * Code comments should augment the code itself.   
